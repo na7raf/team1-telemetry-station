@@ -1,0 +1,8 @@
+# Local secrets and Python artifacts
+backend/.env
+backend/.venv/
+backend/__pycache__/
+*.pyc
+
+# Runtime telemetry CSV backup
+backend/telemetry_backup.csv
